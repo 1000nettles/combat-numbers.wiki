@@ -21,3 +21,8 @@ Hey, thanks for using the Combat Numbers module! Below we list the user sourced 
 
 * HP Object Path: `hp.value`
 * Temporary HP Object Path: none
+
+### [LANCER](https://github.com/Eranziel/foundryvtt-lancer)
+
+* HP Object Path: `pilot.stats.hp.value`
+* Temporary HP Object Path: none
