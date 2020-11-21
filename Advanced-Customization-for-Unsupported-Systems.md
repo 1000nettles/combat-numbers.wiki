@@ -20,4 +20,4 @@ Hey, thanks for using the Combat Numbers module! Below we list the user sourced 
 ### [Old School Essentials](https://gitlab.com/mesfoliesludiques/foundryvtt-ose)
 
 * HP Object Path: `hp.value`
-* Temporary HP Object Path: `hp.temp`
+* Temporary HP Object Path: none
