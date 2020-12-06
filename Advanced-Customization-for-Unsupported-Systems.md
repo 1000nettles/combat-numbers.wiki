@@ -26,3 +26,8 @@ Hey, thanks for using the Combat Numbers module! Below we list the user sourced 
 
 * HP Object Path: `pilot.stats.hp.value`
 * Temporary HP Object Path: none
+
+### [Twodsix - Cepheus & Traveller (Unofficial)](https://github.com/xdy/twodsix-foundryvtt)
+
+* HP Object Path: `hits.value`
+* Temporary HP Object Path: none
