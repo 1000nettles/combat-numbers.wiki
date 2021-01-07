@@ -24,7 +24,10 @@ Hey, thanks for using the Combat Numbers module! Below we list the user sourced 
 
 ### [LANCER](https://github.com/Eranziel/foundryvtt-lancer)
 
-* HP Object Path: `pilot.stats.hp.value`
+Can only choose one of pilot or mech
+
+* Pilot HP Object Path: `pilot.stats.hp.value`
+* Mech HP Object Path: `mech.hp.value`
 * Temporary HP Object Path: none
 
 ### [Twodsix - Cepheus & Traveller (Unofficial)](https://github.com/xdy/twodsix-foundryvtt)
