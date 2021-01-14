@@ -34,3 +34,7 @@ Can only choose one of pilot or mech
 
 * HP Object Path: `hits.value`
 * Temporary HP Object Path: none
+
+### [Simple Worldbuilding System](https://gitlab.com/foundrynet/worldbuilding)
+
+HP Object Path: `health.value`
