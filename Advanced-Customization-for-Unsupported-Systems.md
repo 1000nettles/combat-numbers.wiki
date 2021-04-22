@@ -38,3 +38,7 @@ Can only choose one of pilot or mech
 ### [Simple Worldbuilding System](https://gitlab.com/foundrynet/worldbuilding)
 
 HP Object Path: `health.value`
+
+### [Tormenta 20](https://gitlab.com/vizael/Tormenta20)
+* HP Object Path: `attributes.pv.value`
+* Temporary HP Object Path: `attributes.pv.temp`
